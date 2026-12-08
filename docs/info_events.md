@@ -4,30 +4,11 @@ Overview
 
 Date | Event | Status 
 -- | -- | --
-1 December 2026 | [Community Meeting (virtual)](#community-meeting-virtual_1) | Scheduled
-3 December 2026 | [Webinar - OpenStudyBuilder Collaboration](#openstudybuilder-collaboration) | Scheduled
 8 December 2026 | [COSA Spotlight - OpenStudyBuilder USDM Uploader](#cosa-spotlight) | Scheduled
-12 January 2027 | [Community Meeting (virtual)](#community-meeting-virtual_2) | Scheduled
-
-## Community Meeting (virtual)
-
-(1 December 2026, virtual event, 15:00-16:00 CET)
-
-Join us at the OpenStudyBuilder community meeting! Don't miss out on the opportunity to ask any questions to us! We can demonstrate various functionality and provide insightful answers. We can discuss on a wide range of subjects.
-
-You can register for the event [here](https://www.linkedin.com/events/7515776353812705281/){target=_blank}.
-
-## OpenStudyBuilder Collaboration
-
-(Webinar Series - part 2, 3 December 2026, 16:00 - 17:30 CET)
-
-**OpenStudyBuilder: From Open Source to an Industry Collaboration**
-
-Did you join our first webinar and see OpenStudyBuilder in action? Or are you already exploring how OpenStudyBuilder could help address challenges across your end-to-end clinical data landscape? Now wondering how your organization can get involved and contribute? Then this webinar is for you.
-
-Join us to learn how organizations collaborate within the OpenStudyBuilder Alliance Model and discover how OpenStudyBuilder supports efficient, end-to-end study design.
-
-You can register for the event [here](https://events.teams.microsoft.com/event/ed9ee6fb-77b9-4897-b78d-90a7f92b516e@fdfed7bd-9f6a-44a1-b694-6e39c468c150?source=copyLinkLegacyShareLinkDialog){target=_blank}.
+12 January 2027 | [Community Meeting (virtual)](#community-meeting-virtual) | Scheduled
+28-30 January 2027 | [PHUSE APAC Connect - Bengaluru, India](#phuse-apac-connect) | Scheduled
+26-27 May 2027 | [CDISC Europe Interchange - Barcelona, Spain](#cdisc-europe-interchange) | Planned
+31 October - 3 November 2027 | [PHUSE EU Connect - Prague, Czech Republic](#phuse-eu-connect) | Planned
 
 ## COSA Spotlight
 
@@ -50,3 +31,31 @@ You can register for the event [here](https://events.teams.microsoft.com/event/e
 Join us at the OpenStudyBuilder community meeting! Don't miss out on the opportunity to ask any questions to us! We can demonstrate various functionality and provide insightful answers. We can discuss on a wide range of subjects.
 
 You can register for the event [here](https://www.linkedin.com/events/7515777043687563264/){target=_blank}.
+
+## PHUSE APAC Connect
+
+(28-30 January 2027 - Bengaluru, India)
+
+**OpenStudyBuilder Enables a Metadata- and Data-Driven Approach**
+
+(by Achyuta Ramarao Sunkarapalli, Novo)
+
+Clinical protocol information is often duplicated across different, isolated systems, creating rework, inconsistencies, and alignment challenges for clinical teams throughout the development value chain. OpenStudyBuilder (OSB) is a key example of a design-thinking approach when combined with technology to achieve operational excellence. This open-source tool is a new approach to the clinical development process that provides a single source of truth for end-to-end digital data flow. It includes a web-based user interface, the Clinical Metadata Repository (clinical MDR), and an API that enables interoperability with other applications. OSB connects multiple clinical roles across the value chain, strengthening alignment and usability and ultimately enhancing business value. This presentation will share Novo Nordisks experience in adopting a metadata- and data-driven approach, including key implementation learnings, realized benefits, and future opportunities to scale OSB and strengthen operational performance across clinical development.
+
+You can register for the event [here](https://events.phuse.global/event/APACConnect27/register){target=_blank}.
+
+## CDISC Europe Interchange
+
+(26-27 May 2027 - Barcelona, Spain)
+
+We plan to join the CDISC Europe Interchange and have submitted some OpenStudyBuilder related presentations. 
+
+Event information is available [here](https://www.cdisc.org/events/interchange/2027-cdisc-europe-interchange){target=_blank}.
+
+## PHUSE EU Connect
+
+(31 October - 3 November 2027 - Prague, Czech Republic)
+
+We plan to join the PHUSE EU Connect and will submit some OpenStudyBuilder related presentations. 
+
+Event information is available [here](https://events.phuse.global/event/EUConnect27/summary){target=_blank}.
