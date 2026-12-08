@@ -23,7 +23,7 @@ Guided by this vision, we made the strategic decision to open source OpenStudyBu
 
 ## Why Open Source?
 
-Novo Nordisk has decided to open source the OpenStudyBuilder solution to enable the industry to benefit from a shared metadata and study definition foundation to accelerate trial design, conduct and submission by increasing consistency, improving efficiency, and driving automation.
+Novo has decided to open source the OpenStudyBuilder solution to enable the industry to benefit from a shared metadata and study definition foundation to accelerate trial design, conduct and submission by increasing consistency, improving efficiency, and driving automation.
 
 The strategy is rooted in the belief that digital transformation in clinical development requires collaboration, transparency, and reusable tools. By sharing OpenStudyBuilder as open source, we aim to foster community contributions, reduce redundant proprietary development, and collectively move towards an interoperable, standards-driven ecosystem.
 

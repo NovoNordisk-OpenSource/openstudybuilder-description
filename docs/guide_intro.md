@@ -4,7 +4,7 @@
 
 The OpenStudyBuilder has been released on 24.10.2022 and is available as open source in [GitHub](https://github.com/NovoNordisk-OpenSource/openstudybuilder-solution){target=_blank}! You can check out this metadata and study definition repository locally, install it on a server or cloud or you can request access to the public available sandbox to play around with example data even without installing anything!  
 
-Thanks to Novo Nordisk for sharing this as open source to enable the next level of collaboration! 
+Thanks to Novo for sharing this as open source to enable the next level of collaboration! 
 
 ## What is the OpenStudyBuilder?
 
@@ -33,7 +33,7 @@ This project homepage contains core information as well as information about upc
 
 ## Demonstration Video
 
-The following video shows a quick demonstration in Version 0.18.
+The following video shows a quick demonstration in Version 0.18 (07-2025).
 
 <iframe
   title="OpenStudyBuilder - Demonstration of Application"
@@ -45,13 +45,13 @@ The following video shows a quick demonstration in Version 0.18.
   allowFullScreen
 ></iframe>
 
-A more detailed desmonstration in Version 0.4 is available as well.
+A more detailed demonstration from a webinar in 12-2026 is available.
 
 <iframe
-  title="OpenStudyBuilder - Demonstration of Application"
+  title="OpenStudyBuilder in Action – From Study Design to Downstream Automation"
   width=720
   height=405
-  src="https://www.youtube.com/embed/dL5CY0BwfEs"
+  src="https://www.youtube.com/embed/zcmb2MgOYSc"
   frameBorder="0"
   allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
   allowFullScreen
@@ -59,7 +59,7 @@ A more detailed desmonstration in Version 0.4 is available as well.
 
 ## Background and Scope
 
-The following video describes the background and scope.
+The following video describes the background and scope (from 2023).
 
 <iframe
   title="OpenStudyBuilder - Background & Scope"
@@ -87,9 +87,9 @@ Please follow our newsletter in [LinkedIn](https://www.linkedin.com/newsletters/
 
 ## Status and Team
 
-Novo Nordisk is using the StudyBuilder (which is the internal name) in production to generate the protocol. The OpenStudyBuilder is contineously enhanced with new features and fixes to support all end-to-end processes along the road. It could become a game changer with a growing community where we as an industry can create a maintain an open tool landscape driven by standards. So please join us. 
+Novo is using the StudyBuilder (which is the internal name) in production to generate the protocol. The OpenStudyBuilder is contineously enhanced with new features and fixes to support all end-to-end processes along the road. It could become a game changer with a growing community where we as an industry can create a maintain an open tool landscape driven by standards. So please join us. 
 
-It's been a pleasure to work with the OpenStudyBuilder team. Novo Nordisk managed a very beautiful group of internals and consultants.  
+It's been a pleasure to work with the OpenStudyBuilder team. Novo managed a very beautiful group of internals and consultants.  
  
 Thanks to all working on the OpenStudyBuilder in the past, currently and who will be in the future.  
 

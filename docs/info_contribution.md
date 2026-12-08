@@ -3,7 +3,7 @@
 (updated 2026-06-24) 
 {: class="guideCreated"}
 
-As OpenStudyBuilder adoption grows, Novo Nordisk is actively enabling broader participation in its development and maintenance. Extensions and integrations can already be built by anyone. Core contributions to the OpenStudyBuilder codebase are supported via a Contributor License Agreement (CLA) process. A formal [collaboration agreement](./collab_intro.md) between Novo Nordisk, Bayer, and Boehringer Ingelheim is now in place, marking a significant step toward a shared industry-driven development model.
+As OpenStudyBuilder adoption grows, Novo is actively enabling broader participation in its development and maintenance. Extensions and integrations can already be built by anyone. Core contributions to the OpenStudyBuilder codebase are supported via a Contributor License Agreement (CLA) process. A formal [collaboration agreement](./collab_intro.md) between Novo, Bayer, and Boehringer Ingelheim is now in place, marking a significant step toward a shared industry-driven development model.
 
 ![Different contribution model options](./img/info_contribution_01.png){: .imageNoBorder}
 
@@ -16,7 +16,7 @@ In the scope of OpenStudyBuilder, additional functionality could be implemented 
     <img src="../img/info_contribution_02.png" class="imageNoBorder" alt="Core Contribution">
   </div>
   <div style="flex: 1;">
-     The "Core Contributions" are changes to the core source code of OpenStudyBuilder, led by Novo Nordisk and released as open-source. Core contributions from outside the formal collaboration agreement are supported via a Contributor License Agreement (CLA) process - see <a href="#core-contributions">below</a> for details.
+     The "Core Contributions" are changes to the core source code of OpenStudyBuilder, led by Novo and released as open-source. Core contributions from outside the formal collaboration agreement are supported via a Contributor License Agreement (CLA) process - see <a href="#core-contributions">below</a> for details.
   </div>
 </div>
 
@@ -49,7 +49,7 @@ If you have questions, contact us via <a href="mailto:OpenStudyBuilder@gmail.com
 
 ## Core Contributions
 
-Core contributions are code changes to the core source code of OpenStudyBuilder, led by Novo Nordisk. Contributing requires a Contributor License Agreement (CLA) - see below for details. Note that the formal collaboration agreement includes its own separate CLA arrangements as part of the partnership terms - the CLA described here applies to contributions outside of that partnership.
+Core contributions are code changes to the core source code of OpenStudyBuilder, led by Novo. Contributing requires a Contributor License Agreement (CLA) - see below for details. Note that the formal collaboration agreement includes its own separate CLA arrangements as part of the partnership terms - the CLA described here applies to contributions outside of that partnership.
 
 ### Contributor License Agreement {#cla}
 
