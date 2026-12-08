@@ -5,7 +5,7 @@ hide:
 
 # From Open Source to an Industry Collaboration
 
-Webinar recording from 3 December 2026 (90 min).
+Webinar recording from 3 December 2026.
 
 Three pharma companies started it, and it is open for more. Learn how the OpenStudyBuilder Collaboration works and how others can join:
 

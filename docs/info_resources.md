@@ -8,7 +8,8 @@ On this page you find a structured list of resources - not complete but containi
 
 Title | Description
 -- | --
-[OpenStudyBuilder Flyer](./presentations/2025-05-08-Flyer.pdf){target=_blank} | Flyer (2025-05-08)
+[OpenStudyBuilder Product Flyer](./presentations/2026-11-01-OpenStudyBuilder-Flyer-Product.pdf){target=_blank} | Flyer (2026-11-01)
+[OpenStudyBuilder Collaboration Flyer](./presentations/2026-11-01-OSB_Flyer_collaboration.pdf){target=_blank} | Flyer (2026-11-01)
 [OpenStudyBuilder Poster](./presentations/2024-10-10-OSB-Poster-SDE-Copenhagen.pdf){target=_blank} | Poster (2024-10-10)
 [OpenStudyBuilder USDM Poster](./presentations/2025-09-OSB-USDM-Poster.pdf){target=_blank} | USDM Poster (2025-09-23)
 [OpenStudyBuilder Status & Collaboration](./presentations/2026-05-20-CDISCEUInterchange-Collaboration.pdf){target=_blank} | OSB in CDISC 360i, Status and Collaboration (2026-05-20)
@@ -32,12 +33,14 @@ Title | Description
 
 Title | Description
 -- | --
-[OpenStudyBuilder - Quick Demonstration Overview (10:40)](https://www.youtube.com/watch?v=7mVddXicmmw){target=_blank} | OpenStudyBuilder Introduction & Demonstration<br>(2025-07-23)
-[OpenStudyBuilder - Demonstration of Application (27:59)](https://www.youtube.com/watch?v=dL5CY0BwfEs){target=_blank} | Demonstration of the Application (Functionality / User Interface)<br>(2023-05-22)
+[OpenStudyBuilder in Action - From Study Design to Downstream Automation (1:16:59)](https://youtu.be/zcmb2MgOYSc){target=_blank} | Webinar with an OpenStudyBuilder **demonstration**<br>(2026-11-27)
+[From Open Source to an Industry Collaboration (1:11:30)](https://youtu.be/F5Il4XYNEYM){target=_blank} | Webinar about the **collaboration**<br>(2026-12-03)
+[OpenStudyBuilder - Quick Demonstration Overview (10:40)](https://www.youtube.com/watch?v=7mVddXicmmw){target=_blank} | **Short** OpenStudyBuilder Introduction & Demonstration<br>(2025-07-23)
 [OpenStudyBuilder in a Nutshell (4:24)](https://www.youtube.com/watch?v=X0UQrOGfEOc){target=_blank} | High Level Overview<br>(2024-05-24)
 [OpenStudyBuilder - Protocol review made easy (5:00)](https://www.youtube.com/watch?v=ywM3f_D9Zx0){target=_blank} | High Level Protocol Overview<br>(2026-02-15)
 [Oracle EDC Integration (13:05)](https://www.youtube.com/watch?v=4-33kqSTdeY){target=_blank} | Intelligent Study Build - Oracle integration with OpenStudyBuilder<br>(2024-06-03)
 [Veeva EDC Integration (4:28)](https://www.youtube.com/watch?v=2bIwZWaNGVQ){target=_blank} | OpenStudyBuilder - Automating the Veeva EDC study setup<br>(2025-11-24)
+[OpenStudyBuilder - Demonstration of Application (27:59)](https://www.youtube.com/watch?v=dL5CY0BwfEs){target=_blank} | Demonstration of the Application (Functionality / User Interface)<br>(2023-05-22)
 [DocuVera - Structured Authoring (56:40)](https://youtu.be/yRZASUBmwY0?si=YH-tPlxP3rDeplsj){target=_blank} | Webinar by DocuVera about Structured Authoring<br>(2025-12-02)
 [Licenses in OpenStudyBuilder (12:49)](https://www.youtube.com/watch?v=diMhCTd7pEY){target=_blank} | Explain used licenses and background around this<br>(2026-02-18)
 [Open Source Practicalities and the legal side (27:00)](https://youtu.be/6CtoH2yZb-I){target=_blank} | Open Source Licenses - Practicalities and the Legal Side<br>(2024-09-12)
@@ -56,6 +59,7 @@ Title | Description
 
 Content | Description
 -- | --
+[Paper](./presentations/2026-11-17-PhusePaper-PAP_OS06.pdf){target=_blank} | Beyond Code: Collaboration Challenges in Pharma Open Source (2026-11-17)
 [Paper](./presentations/2024-11-12-PHUSEConnect-Paper-USDM-DH08.pdf){target=_blank} | Leveraging the USDM Standard in OpenStudyBuilder for Enhanced Data Exchange (2024-11-12)
 [Paper](./presentations/2024-11-12-PHUSEConnect-VeevaSDS-PAP_SI04.pdf){target=_blank} | Mapping a Veeva SDS specification to ODM-XML (2024-11-12)
 [Paper](./presentations/2023-11-06-PHUSE_Paper_TT07.pdf){target=_blank} | Open-Source Protocol Automation with the OpenStudyBuilder (2023-11-06)

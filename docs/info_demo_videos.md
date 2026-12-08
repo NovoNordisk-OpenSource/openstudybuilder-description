@@ -21,13 +21,13 @@ The following video provides an overview of the OpenStudyBuilder, what it is, wh
   allowFullScreen
 ></iframe>
 
-## Detailed Demonstration (2023)
+## Detailed Demonstration (2026)
 
 <iframe
   title="OpenStudyBuilder - Demonstration of Application"
   width=720
   height=400
-  src="https://www.youtube.com/embed/dL5CY0BwfEs"
+  src="https://www.youtube.com/embed/zcmb2MgOYSc"
   frameBorder="0"
   allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
   allowFullScreen
