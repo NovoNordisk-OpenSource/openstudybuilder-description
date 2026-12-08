@@ -20,17 +20,14 @@ From Documents to Connected Metadata: Graphs in Clinical Trials | **Graph** / Ne
 Yes, You Can (Digitalise That) | Protocol digitalisation / **DDF**, SCOPE Summit (2026-10-14)<br/>`2026-10-14-SCOPE_DDF_NN.pdf` | added | Current DDF adoption view
 DDF Adoption Story | **DDF** adoption at Novo Nordisk (2026-05-13)<br/>`2026-05-13-NN_DDF Adoption Journey_2026.pdf` | added | Replaces "DDF Case Study" (2024-10). Optional if the SCOPE 2026 slides are enough
 Good Vibes Only - A Coding Journey to OpenStudyBuilder Extensions | **Extensions** with AI-assisted coding (2026-09-17)<br/>`2026-09-17-SDE-VibeCoding-Extensions.pdf` | added | Only material on extensions
-Buy one - get three! Rule-Based Naming (CodeX) | SoA/SDTM/ADaM metadata via the OSB **API** (2026-05-21)<br/>`2026-05-21-CDISC-Interchange-CodeX.pdf` | added | API integration example
 CDISC 360i & OpenStudyBuilder | End-to-end **360i** enablement, PHUSE EU (2025-11-18)<br/>`2025-11-18-PHUSE-EU-2025-CDISC-360i-OSB.pdf` | added | Current 360i reference
 Enhanced Biomedical Concepts in OpenStudyBuilder | **Activity concepts / BCs** (2025-05-14)<br/>`2025-05-14-CDISC-EU-EnhancedBC-in-OSB-360i.pdf` | added | Only current concept-model deep dive. Replaces the 2022 concept slides
-OpenStudyBuilder Workshop - Schedule of Activities | Hands-on **SoA** → USDM/M11/define.xml (2025-05-13)<br/>`2025-05-13-OpenStudyBuilder_Workshop_SoA.pdf` | added | Good hands-on tutorial material
-OSB - Docuvera Integration | **Structured authoring** / M11 integration (2025-12-02)<br/>`2025-12-02-OSB-DocuVera-Integration.pdf` | added | Optional. Vendor integration example, has a recording
-Community Meeting Overview | Overview & Links (2025-09-08)<br/>`2025-09-08-CommunityMeeting.pdf` | delete | Outdated. Flyers and webinars cover the links
+Community Meeting Overview | Overview & Links (2025-09-08)<br/>`2025-09-08-CommunityMeeting.pdf` | keep | Outdated. Flyers and webinars cover the links
 OpenStudyBuilder Poster | Poster (2024-10-10)<br/>`2024-10-10-OSB-Poster-SDE-Copenhagen.pdf` | delete | Replaced by the 2026-10-22 poster
 OpenStudyBuilder and USDM | Leveraging the USDM Standard (2024-11-12)<br/>links to `2024-03-11-OSB-as-MDR-Collaboration.pdf` | delete | **Wrong link** (should be `2024-11-12-PHUSEConnect-USDM-DH08.pdf`). Replaced by USDM to M11 (2026)
-USDM & Digital Data Flow | DDF Showcase (2024-12-05)<br/>links to `2024-03-11-OSB-as-MDR-Collaboration.pdf` | delete | **Wrong link** (should be `2024-12-05-DDF-Showcase-Final.pdf`). Replaced by 2026 DDF slides
+USDM & Digital Data Flow | DDF Showcase (2024-12-05)<br/>links to `2024-03-11-OSB-as-MDR-Collaboration.pdf` | keep | **Wrong link** (should be `2024-12-05-DDF-Showcase-Final.pdf`). Replaced by 2026 DDF slides
 OpenStudyBuilder as MDR | MDR Collaboration kick-off (2024-03-11)<br/>`2024-03-11-OSB-as-MDR-Collaboration.pdf` | delete | Historic. Replaced by the Alliance Model / collaboration webinar
-Veeva SDS - EDC Integrations | Mapping Veeva SDS to ODM-XML (2024-11-12)<br/>`2024-11-12-PHUSEConnect-VeevaSDS-PRE_SI04.pdf` | delete | Niche, and the SCDM 2026 session covers Veeva. Description date is also wrong (says 2024-04-23)
+Veeva SDS - EDC Integrations | Mapping Veeva SDS to ODM-XML (2024-11-12)<br/>`2024-11-12-PHUSEConnect-VeevaSDS-PRE_SI04.pdf` | keep | Niche, and the SCDM 2026 session covers Veeva. Description date is also wrong (says 2024-04-23)
 OpenStudyBuilder for EDC Integrations | CRF design & EDC integrations workshop (2024-04-23)<br/>`2024-04-23-Workshop_OSB_EDC_Integration.pdf` | delete | Replaced by Protocol to Data Collection (SCDM 2026)
 DDF Case Study | Adoption of DDF @Novo Nordisk (2024-10)<br/>`2024-10-DDF-Case Study-NovoNordisk.pdf` | delete | Replaced by DDF Adoption Story 2026 / SCOPE 2026
 OpenStudyBuilder to DDF and USDM | DDF and USDM format (2024-04-25)<br/>`2024-04-25-OpenStudyBuilder to DDF and USDM.pdf` | delete | Replaced by USDM to M11 and Back (2026)
