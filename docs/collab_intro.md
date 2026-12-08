@@ -88,4 +88,4 @@ Figure 3: OpenStudyBuilder Team at the Novo Meetup
 Beyond the partnership itself, we remain actively engaged in the broader standards community. We continue to be deeply involved in the TransCelerate DDF initiative and in CDISC, where we closely follow and support the 360i project. These connections keep OpenStudyBuilder aligned with where the industry is heading and help ensure that the digital data flow we are building remains open, connected, and interoperable.
 
 !!! info "Get in Touch"
-    If you would like to learn more, explore a collaboration, or simply exchange ideas, please reach out to us at <a href="mailto:openstudybuilder@gmail.com">openstudybuilder@gmail.com</a>. Let's continue to shape the future of digital clinical development together.
+    If you would like to learn more, explore a collaboration, or simply exchange ideas, please reach out to us at <a href="mailto:OpenStudyBuilder@gmail.com">OpenStudyBuilder@gmail.com</a>. Let's continue to shape the future of digital clinical development together.

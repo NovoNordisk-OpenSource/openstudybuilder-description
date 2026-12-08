@@ -5,7 +5,7 @@ hide:
 
 # FAQ
 
-Questions which are not answered in the corresponding documentation section will be answered here. Looking for a different answer? Please address your question in [Slack](https://join.slack.com/t/openstudybuilder/shared_invite/zt-15wjahh1c-4Tf41VseN3j_f76qjHWt3g){target=_blank}.
+Questions which are not answered in the corresponding documentation section will be answered here. Looking for a different answer? Please address your question in [Slack](https://join.slack.com/t/openstudybuilder/shared_invite/zt-19mtauzic-Jvrhtmy7hGstgyiIvB1Wsw){target=_blank}.
 
 ## Confidentiality
 
