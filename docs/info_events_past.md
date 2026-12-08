@@ -4,6 +4,8 @@
 
 Date | Event
 -- | --
+3 December 2026 | Webinar - OpenStudyBuilder Collaboration (virtual)
+1 December 2026 | Community Meeting (virtual)
 25 November 2026 | Webinar - OpenStudyBuilder Demonstration (virtual)
 15-18 November 2026 | PHUSE EU Connect - Glasgow, Scotland
 11 November 2026 | Neo4j Graph Meetup - Berlin, Germany
@@ -25,6 +27,23 @@ Date | Event
 9 March 2026 | Community Meeting (virtual) 
 9 February 2026 | Community Meeting (virtual) 
 12 January 2026 | Community Meeting (virtual)
+
+### OpenStudyBuilder Collaboration
+
+(Webinar Series - part 2, 3 December 2026, 16:00 - 17:30 CET)
+
+**OpenStudyBuilder: From Open Source to an Industry Collaboration**
+
+In this webinar we showed how organizations collaborate within the OpenStudyBuilder Alliance Model, how they can get involved and contribute, and how OpenStudyBuilder supports efficient, end-to-end study design.
+
+The presentation slides are available [here](./presentations/2026-12-03_OSB_webinar_collaboration.pdf){target=_blank}.<br/>
+Video recording is available on [YouTube](https://youtu.be/F5Il4XYNEYM){target=_blank}.
+
+### Community Meeting (virtual)
+
+(1 December 2026, virtual event, 15:00-16:00 CET)
+
+We discussed various aspects of the OpenStudyBuilder in our monthly community meeting.
 
 ### OpenStudyBuilder Demonstration
 
