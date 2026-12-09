@@ -109,7 +109,7 @@ The following companies are currently contributing to the system development:
 
 Company | Website and contact | Description of contribution
 -- | -- | --
-Novo Nordisk | www.novonordisk.com <br> Henrik Lynge, Vice President, BDP MARS, GD, DRD <br> hlyl@novonordisk.com | Funding and license owner for the Clinical MDR and OpenStudyBuilder open-source project. Project leadership, product owner, system design, system development, cloud architecture, system documentation, system validation, …
+Novo | www.novonordisk.com <br> Henrik Lynge, Vice President, BDP MARS, GD, DRD <br> hlyl@novonordisk.com | Funding and license owner for the Clinical MDR and OpenStudyBuilder open-source project. Project leadership, product owner, system design, system development, cloud architecture, system documentation, system validation, …
 Neo4j | www.neo4j.com <br> Jan Aertsen - Professional Services EMEA <br> openstudybuilder@neotechnology.com | Main solution vendor supporting data modelling, system design, system development, cloud architecture and cloud manage services.<br/><br/><ul><li>Documentation Portal</li><li>API Specification </li><li>API service </li><li>Data Model </li><li>Database</li></ul>
 Katja Glass Consulting | www.glacon.eu <br/>Katja Gla&szlig;<br/>Consultant<br/>info@glacon.eu| Community Manager. Open-source project consulting, communication and support.
 EvidentIQ  | www.evidentiq.com <br> J.David Renzelmann, Executive Director Business Development <br> david.renzelmann@evidentiq.com| Past Contribution<br/>Main solution vendor supporting system design, system documentation, system validation, open-source project support and services.
@@ -118,10 +118,10 @@ Microsoft | www.microsoft.com <br> Tianna M. Umann, Business Growth & Innovation
 
 ## Background
 
-This solution is based on a legacy bespoke MDR system at Novo Nordisk, and one of the goals for Novo Nordisk is to ensure that our current sponsor-defined data standards and portfolio of study definitions can be migrated into the new MDR and OpenStudyBuilder system.
+This solution is based on a legacy bespoke MDR system at Novo, and one of the goals for Novo is to ensure that our current sponsor-defined data standards and portfolio of study definitions can be migrated into the new MDR and OpenStudyBuilder system.
 
 The new solution design for the OpenStudyBuilder is deeply inspired by the CDISC 360 PoC project as well as the TransCelerate BioPharma Digital Data Flow (DDF) project. The OpenStudyBuilder aims to become a DDF reference implementation on top of many other features. Furthermore, additional community involvement is appreciated. Additional information how the OpenStudyBuilder can be seen in the DDF context is available [here](./info_ddf.md).
 
-Currently the OpenStudyBuilder solution is only sponsored by Novo Nordisk. Novo Nordisk seeks additional stakeholders that would be interested in co-sponsoring this open-source project.
+Currently the OpenStudyBuilder solution is only sponsored by Novo. Novo seeks additional stakeholders that would be interested in co-sponsoring this open-source project.
 
 The first minimal viable product release for PoC was started in Q3 2022. The initial business go-live for the minimal viable product was Q4 2023.

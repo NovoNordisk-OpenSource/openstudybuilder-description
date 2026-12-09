@@ -3,7 +3,7 @@
 (created 2025-01-20 using v0.12.1) 
 {: class="guideCreated"}
 
-The following animations and descriptions give a quick demonstration of the OpenStudyBuilder solution. A more detailed video is available on [YouTube](https://www.youtube.com/watch?v=dL5CY0BwfEs){target=_blank}.
+The following animations and descriptions give a quick demonstration of the OpenStudyBuilder solution. A more detailed video is available on [YouTube](https://www.youtube.com/watch?v=zcmb2MgOYSc){target=_blank}.
 
 The library is the central place to manage all your standards. This includes controlled terminology (code lists), dictionaries, concepts for activities known as Biomedical Concepts (BCs), units, and standard CRFs. You can define protocol standards using syntax templates and instances to support free text with semantic meaning, which is currently used for objectives, endpoints, time frames, criteria, and more. Additionally, you can browse data exchange standards like SDTM and create clinical programs and projects to group your studies into these categories.
 
@@ -51,7 +51,7 @@ A new sponsor CT package can be created under the "Sponsor CT Packages" area by 
 
 ## Dictionaries
 
-The "Dictionaries" section of the library is where you can browse and manage dictionaries. It is designed to use scripts for loading the dictionaries efficiently. At Novo Nordisk, only relevant terms from the corresponding dictionaries are loaded into the library to maintain a clean and streamlined environment, avoiding unnecessary terms. Loading dictionaries into the OpenStudyBuilder library enables linkage and downstream usage of these items, facilitating seamless integration and data consistency.
+The "Dictionaries" section of the library is where you can browse and manage dictionaries. It is designed to use scripts for loading the dictionaries efficiently. At Novo, only relevant terms from the corresponding dictionaries are loaded into the library to maintain a clean and streamlined environment, avoiding unnecessary terms. Loading dictionaries into the OpenStudyBuilder library enables linkage and downstream usage of these items, facilitating seamless integration and data consistency.
 
 Currently, the following dictionaries are loaded into OpenStudyBuilder:
 

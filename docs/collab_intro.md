@@ -5,15 +5,15 @@ hide:
 
 # Alliance Vision Established - Collaboration Agreement Signed
 
-![Figure 1: The OpenStudyBuilder Alliance Vision Established - Novo Nordisk, Bayer, and Boehringer Ingelheim joining into a collaboration agreement](./img/collab_intro_01.png){: .imageNoBorder}
+![Figure 1: The OpenStudyBuilder Alliance Vision Established - Novo, Bayer, and Boehringer Ingelheim joining into a collaboration agreement](./img/collab_intro_01.png){: .imageNoBorder}
 {: class="imageParagraph"}
 
-Figure 1: The OpenStudyBuilder Alliance Vision Established - Novo Nordisk, Bayer, and Boehringer Ingelheim joining into a collaboration agreement
+Figure 1: The OpenStudyBuilder Alliance Vision Established - Novo, Bayer, and Boehringer Ingelheim joining into a collaboration agreement
 {: class="imageDescription"}
 
 ## A Major Milestone: The OpenStudyBuilder Collaboration
 
-This is a moment we have been working toward for months - and we could not be more excited to share it. The OpenStudyBuilder Alliance vision has been established as a formal collaboration agreement between Novo Nordisk, Bayer, and Boehringer Ingelheim!
+This is a moment we have been working toward for months - and we could not be more excited to share it. The OpenStudyBuilder Alliance vision has been established as a formal collaboration agreement between Novo, Bayer, and Boehringer Ingelheim!
 
 For the first time, three pharmaceutical companies are joining forces around OpenStudyBuilder, turning a shared vision into a committed, formal partnership. This marks a defining step in the journey of OpenStudyBuilder - from an open-source solution into a true industry collaboration.
 
@@ -47,7 +47,7 @@ Figure 2: From a high-value area to an alliance - the rationale behind the colla
 
 ## The Collaboration: From Vision to Agreement
 
-**Finding the right partners.** The journey to this collaboration began with a search. Over the past year, Novo Nordisk set out to find partners willing to engage deeply in the co-development of OpenStudyBuilder - not just to use it, but to help shape and build it further. We presented our vision for a shared, standards-driven industry solution, and found two excellent partners in Bayer and Boehringer Ingelheim. Together, we then specified what we want to achieve, how, and aligned on a common ambition built around three strategic goals:
+**Finding the right partners.** The journey to this collaboration began with a search. Over the past year, Novo set out to find partners willing to engage deeply in the co-development of OpenStudyBuilder - not just to use it, but to help shape and build it further. We presented our vision for a shared, standards-driven industry solution, and found two excellent partners in Bayer and Boehringer Ingelheim. Together, we then specified what we want to achieve, how, and aligned on a common ambition built around three strategic goals:
 
 - Establish OpenStudyBuilder as a true industry solution, through shared engagement and joint responsibility.
 - Mature and consolidate OpenStudyBuilder into a market-leading solution, through accelerated development.
@@ -79,13 +79,13 @@ As this work progresses, there will be plenty to share. As always, we will keep 
 
 OpenStudyBuilder has always been about open collaboration, and that does not change. A contribution process is already in place, so if you are interested in contributing concretely, we warmly invite you to simply get in touch with us. And for those who want to build on top of OpenStudyBuilder, the platform also supports extensions, allowing anyone to implement their own features as self-contained modules without touching the core solution.
 
-![Figure 3: OpenStudyBuilder Team at the Novo Nordisk Meetup](./img/collab_intro_03.png){: .imageNoBorder}
+![Figure 3: OpenStudyBuilder Team at the Novo Meetup](./img/collab_intro_03.png){: .imageNoBorder}
 {: class="imageParagraph"}
 
-Figure 3: OpenStudyBuilder Team at the Novo Nordisk Meetup
+Figure 3: OpenStudyBuilder Team at the Novo Meetup
 {: class="imageDescription"}
 
 Beyond the partnership itself, we remain actively engaged in the broader standards community. We continue to be deeply involved in the TransCelerate DDF initiative and in CDISC, where we closely follow and support the 360i project. These connections keep OpenStudyBuilder aligned with where the industry is heading and help ensure that the digital data flow we are building remains open, connected, and interoperable.
 
 !!! info "Get in Touch"
-    If you would like to learn more, explore a collaboration, or simply exchange ideas, please reach out to us at <a href="mailto:openstudybuilder@gmail.com">openstudybuilder@gmail.com</a>. Let's continue to shape the future of digital clinical development together.
+    If you would like to learn more, explore a collaboration, or simply exchange ideas, please reach out to us at <a href="mailto:OpenStudyBuilder@gmail.com">OpenStudyBuilder@gmail.com</a>. Let's continue to shape the future of digital clinical development together.
